@@ -4,6 +4,8 @@ v2.0.1：纯净版的resultTypePlugin
 
 v2.1.0：在v2.0.1基础上，增加SQL构建，InsertDefinition|UpdateDifinition
 
+v2.1.1：增加自定义枚举值，ICodeEnum,@CodeEnum,IntCodeEnumTypeHandler,StringCodeEnumTypeHandler
+
 1.2 工作模式
 
 1.)mybatis-jpa 是基于Mybatis的增强插件,没有对依赖包(源代码)造成污染.
