@@ -13,8 +13,15 @@
 + Boolean-->BooleanTypeHandler
 
 + Enum默认为EnumTypeHandler
+  使用@Enumerated(EnumType.ORDINAL) 指定为 EnumOrdinalTypeHandler
 
-+ 使用@Enumerated(EnumType.ORDINAL) 指定为 EnumOrdinalTypeHandler
++ Enum实现ICodeEnum接口实现自定义枚举值
+
+  使用@CodeEnum(CodeType.INT) 指定为 IntCodeEnumTypeHandler
+
+  或@CodeEnum(CodeType.STRING) 指定为 StringCodeEnumTypeHandler
+
++ @CodeEnum 优先级 高于 @Enumerated
 
 #### InsertDefinition:
 
